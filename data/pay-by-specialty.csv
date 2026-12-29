@@ -1,0 +1,33 @@
+date,group,name,median_weekly,p25_weekly,p75_weekly,open_assignments,agencies
+2026-12-29,specialty,Nurse practitioner,3550,3194,3950,54,3
+2026-12-29,specialty,Nurse educator,3422,3323.5,3697.5,7,3
+2026-12-29,specialty,Nurse manager,2916,2408.5,3238,59,13
+2026-12-29,specialty,Cath lab nurse,2550,2379,2819,1630,21
+2026-12-29,specialty,Nurse supervisor,2527,2196,2706,103,13
+2026-12-29,specialty,Infusion nurse,2435,2213,2623.75,170,16
+2026-12-29,specialty,Operating room nurse,2394,2149,2670,3293,21
+2026-12-29,specialty,Labor and delivery nurse,2387,2071.25,2749,1951,20
+2026-12-29,specialty,RN case manager,2356.5,2081,2647.75,673,19
+2026-12-29,specialty,Wound care nurse,2337,2086,2557.5,99,16
+2026-12-29,specialty,Endoscopy nurse,2292,2028,2589,306,18
+2026-12-29,specialty,Pediatric nurse,2266.5,2034,2481.75,371,18
+2026-12-29,specialty,NICU nurse,2262,2015,2483,578,20
+2026-12-29,specialty,Home health nurse,2243,2063,2502,591,17
+2026-12-29,specialty,ICU nurse,2200,1974,2471.5,5553,21
+2026-12-29,specialty,Oncology nurse,2170.5,1945.25,2418.5,663,18
+2026-12-29,specialty,PACU nurse,2169,1914.5,2419,887,21
+2026-12-29,specialty,Emergency room nurse,2157,1951,2364,5650,21
+2026-12-29,specialty,Clinic nurse,2145,1893.5,2367,237,16
+2026-12-29,specialty,Hospice nurse,2125,1988.75,2426,100,14
+2026-12-29,specialty,Telemetry nurse,2119,1915,2307,6056,21
+2026-12-29,specialty,Charge nurse,2096.5,1962.5,2403,20,5
+2026-12-29,specialty,Registered nurse,2078,1877.25,2305,3058,21
+2026-12-29,specialty,Med-surg nurse,2053,1854,2266,4726,20
+2026-12-29,specialty,Dialysis nurse,2053,1836,2139,140,19
+2026-12-29,specialty,Psychiatric nurse,1998,1789,2155,535,20
+2026-12-29,specialty,Mother-baby nurse,1948,1632,2284,258,18
+2026-12-29,specialty,Licensed practical nurse,1448,1282,1607,799,20
+2026-12-29,specialty,Medication aide,1146,1073,1308.5,10,4
+2026-12-29,specialty,Dialysis technician,1071,1024,1131,7,6
+2026-12-29,specialty,Certified nursing assistant,1013,897.25,1160,390,11
+2026-12-29,specialty,Patient care technician,994,901.5,1034.5,20,4
