@@ -95,6 +95,7 @@ def main():
         f"- **By specialty:** {', '.join(say)}." if say else "",
         "- **What a weekly figure is:** the gross an agency posts, taxable hourly pay plus money for housing and meals. That money is tax-free only for a nurse who keeps a home elsewhere and pays for it.", "",
         f"[Pay and open assignments by state on NursingJobs.Now]({link('/travel-nurse-pay')}) · [Is this offer fair? Check it against its state and specialty]({link('/travel-nurse-offer-check')})", "",
+        f"**Looking for the contracts themselves?** [Travel nurse jobs by state, specialty, agency and start month](https://github.com/{OWNER}/Travel-Nurse-Jobs-2027), read every day.", "",
         "Jump to: [by state](#by-state), [by specialty](#by-specialty), [by agency](#by-agency), [data](#the-data)", "",
         "## By state", "", "Registered and practical nurses, every specialty together. Middle pay is the median: half of the assignments pay more, half pay less. Each state opens its own page, with its cities and specialties.", "",
         *table("State", [(f"[{s['name']}]({link('/travel-nurse-pay/' + slug(s['name']))})", "state", s["name"], s) for s in states]), "",

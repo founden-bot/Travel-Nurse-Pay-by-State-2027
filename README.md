@@ -8,6 +8,8 @@
 
 [Pay and open assignments by state on NursingJobs.Now](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-nurse-pay-list) · [Is this offer fair? Check it against its state and specialty](https://nursingjobs.now/travel-nurse-offer-check?utm_source=github&utm_medium=travel-nurse-pay-list)
 
+**Looking for the contracts themselves?** [Travel nurse jobs by state, specialty, agency and start month](https://github.com/founden-bot/Travel-Nurse-Jobs-2027), read every day.
+
 Jump to: [by state](#by-state), [by specialty](#by-specialty), [by agency](#by-agency), [data](#the-data)
 
 ## By state
