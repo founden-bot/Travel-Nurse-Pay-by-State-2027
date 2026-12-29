@@ -10,7 +10,7 @@
 
 **Looking for the contracts themselves?** [Travel nurse jobs by state, specialty, agency and start month](https://github.com/founden-bot/Travel-Nurse-Jobs-2027), read every day.
 
-Jump to: [by state](#by-state), [by specialty](#by-specialty), [by agency](#by-agency), [data](#the-data)
+Jump to: [by state](#by-state), [by specialty](#by-specialty), {'[by city](#by-city), ' if cities else ''}[by agency](#by-agency), [data](#the-data)
 
 ## By state
 
@@ -107,6 +107,75 @@ Registered and practical nurses, every specialty together. Middle pay is the med
 | Certified nursing assistant | **$1,013** | $897 to $1,160 | 390 | 11 |
 | Patient care technician | **$994** | $902 to $1,035 | 20 | 4 |
 
+## By city
+
+The 60 cities with the most open assignments, of 529 where enough agencies hire to say what the city pays. Each city opens its own page: its agencies, its specialties, what hospital staff earn there and the housing limit.
+
+| City | Middle pay, a week | Half pay between | Open now | Agencies |
+|---|---|---|---|---|
+| [Atlanta, GA](https://nursingjobs.now/travel-nurse-pay/georgia/atlanta?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,016** | $1,886 to $2,180 | 344 | 20 |
+| [Asheville, NC](https://nursingjobs.now/travel-nurse-pay/north-carolina/asheville?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,048** | $1,936 to $2,271 | 342 | 16 |
+| [San Antonio, TX](https://nursingjobs.now/travel-nurse-pay/texas/san-antonio?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,905** | $1,715 to $2,157 | 254 | 17 |
+| [Nashville, TN](https://nursingjobs.now/travel-nurse-pay/tennessee/nashville?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,945** | $1,738 to $2,173 | 247 | 16 |
+| [Rochester, NY](https://nursingjobs.now/travel-nurse-pay/new-york/rochester?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,299** | $2,133 to $2,613 | 247 | 15 |
+| [Los Angeles, CA](https://nursingjobs.now/travel-nurse-pay/california/los-angeles?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,510** | $2,250 to $2,822 | 223 | 15 |
+| [Boston, MA](https://nursingjobs.now/travel-nurse-pay/massachusetts/boston?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,551** | $2,321 to $2,822 | 210 | 13 |
+| [Oklahoma City, OK](https://nursingjobs.now/travel-nurse-pay/oklahoma/oklahoma-city?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,315** | $2,094 to $2,478 | 210 | 13 |
+| [Austin, TX](https://nursingjobs.now/travel-nurse-pay/texas/austin?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,806** | $1,682 to $1,991 | 209 | 16 |
+| [Richmond, VA](https://nursingjobs.now/travel-nurse-pay/virginia/richmond?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,075** | $1,945 to $2,293 | 207 | 15 |
+| [St. Louis, MO](https://nursingjobs.now/travel-nurse-pay/missouri/st-louis?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,246** | $2,007 to $2,556 | 202 | 12 |
+| [Baltimore, MD](https://nursingjobs.now/travel-nurse-pay/maryland/baltimore?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,257** | $2,081 to $2,508 | 187 | 15 |
+| [Tucson, AZ](https://nursingjobs.now/travel-nurse-pay/arizona/tucson?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,082** | $1,978 to $2,264 | 184 | 14 |
+| [Tulsa, OK](https://nursingjobs.now/travel-nurse-pay/oklahoma/tulsa?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,033** | $1,727 to $2,207 | 172 | 15 |
+| [Dallas, TX](https://nursingjobs.now/travel-nurse-pay/texas/dallas?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,718** | $1,564 to $1,930 | 163 | 16 |
+| [Phoenix, AZ](https://nursingjobs.now/travel-nurse-pay/arizona/phoenix?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,229** | $2,082 to $2,515 | 156 | 12 |
+| [Columbus, OH](https://nursingjobs.now/travel-nurse-pay/ohio/columbus?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,322** | $2,066 to $2,498 | 153 | 16 |
+| [Cleveland, OH](https://nursingjobs.now/travel-nurse-pay/ohio/cleveland?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,195** | $2,000 to $2,453 | 149 | 16 |
+| [Peoria, IL](https://nursingjobs.now/travel-nurse-pay/illinois/peoria?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,422** | $2,347 to $2,588 | 149 | 12 |
+| [Houston, TX](https://nursingjobs.now/travel-nurse-pay/texas/houston?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,864** | $1,694 to $2,297 | 148 | 14 |
+| [Seattle, WA](https://nursingjobs.now/travel-nurse-pay/washington/seattle?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,350** | $2,131 to $2,589 | 145 | 15 |
+| [Wichita, KS](https://nursingjobs.now/travel-nurse-pay/kansas/wichita?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,126** | $1,985 to $2,400 | 143 | 15 |
+| [Denver, CO](https://nursingjobs.now/travel-nurse-pay/colorado/denver?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,862** | $1,691 to $2,146 | 141 | 17 |
+| [Salem, VA](https://nursingjobs.now/travel-nurse-pay/virginia/salem?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,077** | $1,917 to $2,260 | 130 | 12 |
+| [Fort Worth, TX](https://nursingjobs.now/travel-nurse-pay/texas/fort-worth?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,816** | $1,664 to $2,087 | 125 | 14 |
+| [Milwaukee, WI](https://nursingjobs.now/travel-nurse-pay/wisconsin/milwaukee?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,315** | $2,138 to $2,529 | 125 | 13 |
+| [Kansas City, MO](https://nursingjobs.now/travel-nurse-pay/missouri/kansas-city?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,088** | $1,892 to $2,373 | 124 | 13 |
+| [Madison, WI](https://nursingjobs.now/travel-nurse-pay/wisconsin/madison?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,371** | $2,189 to $2,550 | 124 | 14 |
+| [Des Moines, IA](https://nursingjobs.now/travel-nurse-pay/iowa/des-moines?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,166** | $2,081 to $2,303 | 121 | 17 |
+| [Rockford, IL](https://nursingjobs.now/travel-nurse-pay/illinois/rockford?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,378** | $2,230 to $2,523 | 120 | 14 |
+| [Portland, OR](https://nursingjobs.now/travel-nurse-pay/oregon/portland?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,423** | $2,208 to $2,671 | 119 | 16 |
+| [Albuquerque, NM](https://nursingjobs.now/travel-nurse-pay/new-mexico/albuquerque?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,331** | $2,099 to $2,585 | 118 | 13 |
+| [San Francisco, CA](https://nursingjobs.now/travel-nurse-pay/california/san-francisco?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,584** | $2,316 to $2,896 | 118 | 10 |
+| [Columbia, MO](https://nursingjobs.now/travel-nurse-pay/missouri/columbia?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,164** | $1,972 to $2,406 | 115 | 14 |
+| [New York, NY](https://nursingjobs.now/travel-nurse-pay/new-york/new-york?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,371** | $2,111 to $2,749 | 115 | 13 |
+| [Chicago, IL](https://nursingjobs.now/travel-nurse-pay/illinois/chicago?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,058** | $1,920 to $2,322 | 110 | 13 |
+| [El Paso, TX](https://nursingjobs.now/travel-nurse-pay/texas/el-paso?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,834** | $1,688 to $2,125 | 110 | 13 |
+| [Indianapolis, IN](https://nursingjobs.now/travel-nurse-pay/indiana/indianapolis?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,074** | $1,959 to $2,250 | 110 | 11 |
+| [Gainesville, FL](https://nursingjobs.now/travel-nurse-pay/florida/gainesville?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,764** | $1,688 to $1,997 | 109 | 13 |
+| [Charleston, SC](https://nursingjobs.now/travel-nurse-pay/south-carolina/charleston?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,864** | $1,763 to $2,216 | 106 | 14 |
+| [Louisville, KY](https://nursingjobs.now/travel-nurse-pay/kentucky/louisville?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,253** | $2,067 to $2,420 | 102 | 12 |
+| [New Brunswick, NJ](https://nursingjobs.now/travel-nurse-pay/new-jersey/new-brunswick?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,357** | $2,257 to $2,482 | 102 | 12 |
+| [New Haven, CT](https://nursingjobs.now/travel-nurse-pay/connecticut/new-haven?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,575** | $2,317 to $2,863 | 102 | 8 |
+| [Philadelphia, PA](https://nursingjobs.now/travel-nurse-pay/pennsylvania/philadelphia?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,230** | $2,101 to $2,485 | 102 | 16 |
+| [Augusta, GA](https://nursingjobs.now/travel-nurse-pay/georgia/augusta?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,976** | $1,791 to $2,181 | 101 | 13 |
+| [Overland Park, KS](https://nursingjobs.now/travel-nurse-pay/kansas/overland-park?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,950** | $1,864 to $2,081 | 101 | 11 |
+| [Aurora, CO](https://nursingjobs.now/travel-nurse-pay/colorado/aurora?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,121** | $1,691 to $2,533 | 99 | 15 |
+| [Arlington, TX](https://nursingjobs.now/travel-nurse-pay/texas/arlington?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,715** | $1,659 to $1,967 | 96 | 13 |
+| [Omaha, NE](https://nursingjobs.now/travel-nurse-pay/nebraska/omaha?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,395** | $2,230 to $2,607 | 96 | 12 |
+| [Plano, TX](https://nursingjobs.now/travel-nurse-pay/texas/plano?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,800** | $1,680 to $2,104 | 96 | 15 |
+| [Hudson, FL](https://nursingjobs.now/travel-nurse-pay/florida/hudson?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,083** | $1,931 to $2,391 | 95 | 13 |
+| [Lawrenceville, GA](https://nursingjobs.now/travel-nurse-pay/georgia/lawrenceville?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,813** | $1,708 to $2,183 | 94 | 13 |
+| [Mesa, AZ](https://nursingjobs.now/travel-nurse-pay/arizona/mesa?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,158** | $2,071 to $2,257 | 93 | 11 |
+| [Springfield, MO](https://nursingjobs.now/travel-nurse-pay/missouri/springfield?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,044** | $1,929 to $2,204 | 93 | 12 |
+| [Marietta, GA](https://nursingjobs.now/travel-nurse-pay/georgia/marietta?utm_source=github&utm_medium=travel-nurse-pay-list) | **$1,897** | $1,804 to $2,107 | 92 | 9 |
+| [Spokane, WA](https://nursingjobs.now/travel-nurse-pay/washington/spokane?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,277** | $2,152 to $2,380 | 92 | 13 |
+| [Oakland, CA](https://nursingjobs.now/travel-nurse-pay/california/oakland?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,557** | $2,394 to $2,738 | 91 | 10 |
+| [Tacoma, WA](https://nursingjobs.now/travel-nurse-pay/washington/tacoma?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,385** | $2,266 to $2,616 | 91 | 13 |
+| [Newark, NJ](https://nursingjobs.now/travel-nurse-pay/new-jersey/newark?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,454** | $2,248 to $2,712 | 90 | 13 |
+| [Springfield, IL](https://nursingjobs.now/travel-nurse-pay/illinois/springfield?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,406** | $2,280 to $2,598 | 90 | 10 |
+
+**Every city, state by state:** [Alabama](states/alabama.md) (5), [Alaska](states/alaska.md) (4), [Arizona](states/arizona.md) (18), [Arkansas](states/arkansas.md) (2), [California](states/california.md) (52), [Colorado](states/colorado.md) (13), [Connecticut](states/connecticut.md) (6), [Florida](states/florida.md) (30), [Georgia](states/georgia.md) (20), [Hawaii](states/hawaii.md) (4), [Idaho](states/idaho.md) (3), [Illinois](states/illinois.md) (18), [Indiana](states/indiana.md) (10), [Iowa](states/iowa.md) (10), [Kansas](states/kansas.md) (5), [Kentucky](states/kentucky.md) (11), [Louisiana](states/louisiana.md) (7), [Maine](states/maine.md) (6), [Maryland](states/maryland.md) (5), [Massachusetts](states/massachusetts.md) (17), [Michigan](states/michigan.md) (13), [Minnesota](states/minnesota.md) (3), [Mississippi](states/mississippi.md) (5), [Missouri](states/missouri.md) (9), [Montana](states/montana.md) (3), [Nebraska](states/nebraska.md) (3), [Nevada](states/nevada.md) (2), [New Hampshire](states/new-hampshire.md) (8), [New Jersey](states/new-jersey.md) (9), [New Mexico](states/new-mexico.md) (6), [New York](states/new-york.md) (19), [North Carolina](states/north-carolina.md) (31), [North Dakota](states/north-dakota.md) (2), [Ohio](states/ohio.md) (16), [Oklahoma](states/oklahoma.md) (4), [Oregon](states/oregon.md) (4), [Pennsylvania](states/pennsylvania.md) (11), [Rhode Island](states/rhode-island.md) (2), [South Carolina](states/south-carolina.md) (9), [South Dakota](states/south-dakota.md) (2), [Tennessee](states/tennessee.md) (15), [Texas](states/texas.md) (40), [Utah](states/utah.md) (1), [Vermont](states/vermont.md) (4), [Virginia](states/virginia.md) (23), [Washington](states/washington.md) (14), [West Virginia](states/west-virginia.md) (8), [Wisconsin](states/wisconsin.md) (16), [Wyoming](states/wyoming.md) (1).
+
 ## By agency
 
 The agencies with 300 or more open assignments. A higher middle can come from a different mix of states and specialties, so compare offers for the same job.
@@ -144,6 +213,7 @@ The agencies with 300 or more open assignments. A higher middle can come from a 
 Every night NursingJobs.Now reads the travel assignments staffing agencies have open and takes the weekly pay each one states. A job posted many times at one rate counts once. A row is shown when at least three agencies stand behind it.
 
 - [data/pay-by-state.csv](data/pay-by-state.csv) and [data/pay-by-specialty.csv](data/pay-by-specialty.csv): the figures above.
+- [data/pay-by-city.csv](data/pay-by-city.csv): every city's figures today.
 - [data/history.csv](data/history.csv): every day's figures since December 29, 2026.
 
 Free to use with credit to [NursingJobs.Now](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-nurse-pay-list) (CC BY 4.0). New graduate, or looking for a staff job? See [new grad nurse jobs](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs) and [nurse hiring events](https://github.com/founden-bot/Nurse-Hiring-Events).
