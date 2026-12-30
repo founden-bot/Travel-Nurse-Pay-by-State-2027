@@ -1,33 +1,33 @@
 date,group,name,median_weekly,p25_weekly,p75_weekly,open_assignments,agencies
-2026-12-29,specialty,Nurse practitioner,3550,3194,3950,54,3
-2026-12-29,specialty,Nurse educator,3422,3323.5,3697.5,7,3
-2026-12-29,specialty,Nurse manager,2916,2408.5,3238,59,13
-2026-12-29,specialty,Cath lab nurse,2550,2379,2819,1630,21
-2026-12-29,specialty,Nurse supervisor,2527,2196,2706,103,13
-2026-12-29,specialty,Infusion nurse,2435,2213,2623.75,170,16
-2026-12-29,specialty,Operating room nurse,2394,2149,2670,3293,21
-2026-12-29,specialty,Labor and delivery nurse,2387,2071.25,2749,1951,20
-2026-12-29,specialty,RN case manager,2356.5,2081,2647.75,673,19
-2026-12-29,specialty,Wound care nurse,2337,2086,2557.5,99,16
-2026-12-29,specialty,Endoscopy nurse,2292,2028,2589,306,18
-2026-12-29,specialty,Pediatric nurse,2266.5,2034,2481.75,371,18
-2026-12-29,specialty,NICU nurse,2262,2015,2483,578,20
-2026-12-29,specialty,Home health nurse,2243,2063,2502,591,17
-2026-12-29,specialty,ICU nurse,2200,1974,2471.5,5553,21
-2026-12-29,specialty,Oncology nurse,2170.5,1945.25,2418.5,663,18
-2026-12-29,specialty,PACU nurse,2169,1914.5,2419,887,21
-2026-12-29,specialty,Emergency room nurse,2157,1951,2364,5650,21
-2026-12-29,specialty,Clinic nurse,2145,1893.5,2367,237,16
-2026-12-29,specialty,Hospice nurse,2125,1988.75,2426,100,14
-2026-12-29,specialty,Telemetry nurse,2119,1915,2307,6056,21
-2026-12-29,specialty,Charge nurse,2096.5,1962.5,2403,20,5
-2026-12-29,specialty,Registered nurse,2078,1877.25,2305,3058,21
-2026-12-29,specialty,Med-surg nurse,2053,1854,2266,4726,20
-2026-12-29,specialty,Dialysis nurse,2053,1836,2139,140,19
-2026-12-29,specialty,Psychiatric nurse,1998,1789,2155,535,20
-2026-12-29,specialty,Mother-baby nurse,1948,1632,2284,258,18
-2026-12-29,specialty,Licensed practical nurse,1448,1282,1607,799,20
-2026-12-29,specialty,Medication aide,1146,1073,1308.5,10,4
-2026-12-29,specialty,Dialysis technician,1071,1024,1131,7,6
-2026-12-29,specialty,Certified nursing assistant,1013,897.25,1160,390,11
-2026-12-29,specialty,Patient care technician,994,901.5,1034.5,20,4
+2026-12-30,specialty,Nurse practitioner,3550,3525,3950,56,3
+2026-12-30,specialty,Nurse educator,3422,3323.5,3697.5,7,3
+2026-12-30,specialty,Nurse manager,2941.5,2437.75,3238,58,13
+2026-12-30,specialty,Cath lab nurse,2558,2382.25,2824.75,1643,20
+2026-12-30,specialty,Nurse supervisor,2527,2217,2707,99,13
+2026-12-30,specialty,Infusion nurse,2432,2207,2617,179,17
+2026-12-30,specialty,Operating room nurse,2391,2143.75,2663,3422,21
+2026-12-30,specialty,Labor and delivery nurse,2388,2063.5,2748.5,1987,20
+2026-12-30,specialty,Wound care nurse,2376.5,2182.25,2590.75,104,16
+2026-12-30,specialty,RN case manager,2355,2089.5,2640.75,707,19
+2026-12-30,specialty,Endoscopy nurse,2312.5,2041.25,2569,331,18
+2026-12-30,specialty,Pediatric nurse,2275,2048,2487,388,18
+2026-12-30,specialty,NICU nurse,2262,2014.5,2516,551,20
+2026-12-30,specialty,Home health nurse,2259.5,2060.5,2526.5,594,17
+2026-12-30,specialty,ICU nurse,2200,1969,2472,5673,21
+2026-12-30,specialty,PACU nurse,2175,1930,2422,893,21
+2026-12-30,specialty,Oncology nurse,2172,1958.5,2432.5,672,18
+2026-12-30,specialty,Emergency room nurse,2160,1952,2367,5718,21
+2026-12-30,specialty,Clinic nurse,2145,1851.75,2376.5,246,16
+2026-12-30,specialty,Hospice nurse,2127,1989,2418,92,14
+2026-12-30,specialty,Telemetry nurse,2117,1911,2301,6167,21
+2026-12-30,specialty,Charge nurse,2096.5,1964,2521,22,5
+2026-12-30,specialty,Registered nurse,2081,1888,2316,3113,21
+2026-12-30,specialty,Dialysis nurse,2053,1863,2138.5,151,19
+2026-12-30,specialty,Med-surg nurse,2051,1853,2263,4809,20
+2026-12-30,specialty,Psychiatric nurse,2022,1804.5,2172.5,561,20
+2026-12-30,specialty,Mother-baby nurse,1937,1633,2284,272,18
+2026-12-30,specialty,Licensed practical nurse,1462,1282,1610,784,19
+2026-12-30,specialty,Medication aide,1146,1073,1308.5,10,4
+2026-12-30,specialty,Dialysis technician,1071,1024,1131,7,6
+2026-12-30,specialty,Certified nursing assistant,1013,894,1160,374,11
+2026-12-30,specialty,Patient care technician,989,896,1017,19,4

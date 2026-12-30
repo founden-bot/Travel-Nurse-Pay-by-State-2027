@@ -1,11 +1,11 @@
 ---
 title: "Travel Nurse Pay in Rhode Island by City (2027)"
-description: "A travel nurse assignment in Rhode Island pays $2,473 a week in the middle. Weekly pay in 2 cities, read December 29, 2026. Updated every day."
+description: "A travel nurse assignment in Rhode Island pays $2,473 a week in the middle. Weekly pay in 2 cities, read December 30, 2026. Updated every day."
 ---
 
 # Travel Nurse Pay in Rhode Island by City (2027)
 
-**An open travel nurse assignment in Rhode Island pays $2,473 a week in the middle, and half pay between $2,396 and $2,660. Read December 29, 2026 from 72 open assignments at 13 staffing agencies. Updated every day.**
+**An open travel nurse assignment in Rhode Island pays $2,473 a week in the middle, and half pay between $2,396 and $2,660. Read December 30, 2026 from 72 open assignments at 13 staffing agencies. Updated every day.**
 
 Warwick, RI pays most of the 2 cities below: $2,655 a week in the middle.
 
