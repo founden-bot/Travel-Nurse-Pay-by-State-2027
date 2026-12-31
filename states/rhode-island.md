@@ -1,20 +1,20 @@
 ---
 title: "Travel Nurse Pay in Rhode Island by City (2027)"
-description: "A travel nurse assignment in Rhode Island pays $2,473 a week in the middle. Weekly pay in 2 cities, read December 30, 2026. Updated every day."
+description: "A travel nurse assignment in Rhode Island pays $2,465 a week in the middle. Weekly pay in 2 cities, read December 31, 2026. Updated every day."
 ---
 
 # Travel Nurse Pay in Rhode Island by City (2027)
 
-**An open travel nurse assignment in Rhode Island pays $2,473 a week in the middle, and half pay between $2,396 and $2,660. Read December 30, 2026 from 72 open assignments at 13 staffing agencies. Updated every day.**
+**An open travel nurse assignment in Rhode Island pays $2,465 a week in the middle, and half pay between $2,358 and $2,656. Read December 31, 2026 from 80 open assignments at 16 staffing agencies. Updated every day.**
 
-Warwick, RI pays most of the 2 cities below: $2,655 a week in the middle.
+Warwick, RI pays most of the 2 cities below: $2,620 a week in the middle.
 
 [Travel nurse pay in Rhode Island, by specialty](https://nursingjobs.now/travel-nurse-pay/rhode-island?utm_source=github&utm_medium=travel-nurse-pay-list) on NursingJobs.Now · [Open travel contracts in Rhode Island](https://github.com/founden-bot/Travel-Nurse-Jobs-2027/blob/main/states/rhode-island.md)
 
 | City | Middle pay, a week | Half pay between | Open now | Agencies |
 |---|---|---|---|---|
-| [Warwick, RI](https://nursingjobs.now/travel-nurse-pay/rhode-island/warwick?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,655** | $2,446 to $2,779 | 23 | 6 |
-| [Providence, RI](https://nursingjobs.now/travel-nurse-pay/rhode-island/providence?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,491** | $2,427 to $2,644 | 21 | 7 |
+| [Providence, RI](https://nursingjobs.now/travel-nurse-pay/rhode-island/providence?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,497** | $2,429 to $2,661 | 22 | 8 |
+| [Warwick, RI](https://nursingjobs.now/travel-nurse-pay/rhode-island/warwick?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,620** | $2,446 to $2,762 | 20 | 6 |
 
 Middle pay is the median: half of the assignments pay more, half pay less. It is the gross an agency posts, taxable hourly pay plus money for housing and meals. A city is here from 20 open assignments, when at least three agencies stand behind its figure.
 

@@ -1,11 +1,11 @@
 ---
 title: "Travel Nurse Pay in North Dakota by City (2027)"
-description: "A travel nurse assignment in North Dakota pays $2,293 a week in the middle. Weekly pay in 3 cities, read December 30, 2026. Updated every day."
+description: "A travel nurse assignment in North Dakota pays $2,281 a week in the middle. Weekly pay in 3 cities, read December 31, 2026. Updated every day."
 ---
 
 # Travel Nurse Pay in North Dakota by City (2027)
 
-**An open travel nurse assignment in North Dakota pays $2,293 a week in the middle, and half pay between $2,034 and $2,594. Read December 30, 2026 from 299 open assignments at 17 staffing agencies. Updated every day.**
+**An open travel nurse assignment in North Dakota pays $2,281 a week in the middle, and half pay between $2,040 and $2,582. Read December 31, 2026 from 358 open assignments at 26 staffing agencies. Updated every day.**
 
 Fargo, ND pays most of the 3 cities below: $2,561 a week in the middle.
 
@@ -13,9 +13,9 @@ Fargo, ND pays most of the 3 cities below: $2,561 a week in the middle.
 
 | City | Middle pay, a week | Half pay between | Open now | Agencies |
 |---|---|---|---|---|
-| [Bismarck, ND](https://nursingjobs.now/travel-nurse-pay/north-dakota/bismarck?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,295** | $2,000 to $2,510 | 71 | 8 |
-| [Fargo, ND](https://nursingjobs.now/travel-nurse-pay/north-dakota/fargo?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,561** | $2,422 to $2,653 | 62 | 9 |
-| [Devils Lake, ND](https://nursingjobs.now/travel-nurse-pay/north-dakota/devils-lake?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,412** | $2,178 to $2,761 | 20 | 10 |
+| [Bismarck, ND](https://nursingjobs.now/travel-nurse-pay/north-dakota/bismarck?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,319** | $2,001 to $2,544 | 70 | 8 |
+| [Fargo, ND](https://nursingjobs.now/travel-nurse-pay/north-dakota/fargo?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,561** | $2,422 to $2,649 | 53 | 9 |
+| [Devils Lake, ND](https://nursingjobs.now/travel-nurse-pay/north-dakota/devils-lake?utm_source=github&utm_medium=travel-nurse-pay-list) | **$2,331** | $2,179 to $2,755 | 21 | 11 |
 
 Middle pay is the median: half of the assignments pay more, half pay less. It is the gross an agency posts, taxable hourly pay plus money for housing and meals. A city is here from 20 open assignments, when at least three agencies stand behind its figure.
 
