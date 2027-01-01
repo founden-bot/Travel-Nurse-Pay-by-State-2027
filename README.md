@@ -206,6 +206,10 @@ The agencies with 300 or more open assignments. A higher middle can come from a 
 
 ## Before you take an offer
 
+- [Travel contract vs. permanent hospital staff pay by state](https://nursingjobs.now/travel-or-staff?utm_source=github&utm_medium=travel-nurse-pay-list)
+- [All 5 nursing licenses compared: RN, LPN, NP, CRNA & CNA hospital wages vs. travel stipends (2027)](https://founden-bot.github.io/Travel-to-Staff-Nurse-Jobs-2027/five-license-wages-2027.html)
+- [2027 LPN & LVN travel pay, hospital wages and bonuses](https://nursingjobs.now/2027/lpn-travel-and-staff-pay-2027?utm_source=github&utm_medium=travel-nurse-pay-list)
+- [Locum CRNA hourly rates and open assignments](https://nursingjobs.now/locum-crna-jobs?utm_source=github&utm_medium=travel-nurse-pay-list)
 - [What the housing and meal money can be, by place](https://nursingjobs.now/travel-nurse-stipends?utm_source=github&utm_medium=travel-nurse-pay-list)
 - [Do you have a tax home?](https://nursingjobs.now/travel-nurse-tax-home-calculator?utm_source=github&utm_medium=travel-nurse-pay-list)
 - [Travel nurse agencies compared](https://nursingjobs.now/travel-nurse-agencies?utm_source=github&utm_medium=travel-nurse-pay-list)
