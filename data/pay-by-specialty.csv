@@ -1,33 +1,33 @@
 date,group,name,median_weekly,p25_weekly,p75_weekly,open_assignments,agencies
-2026-12-31,specialty,Nurse practitioner,3550,3194,3772.5,62,4
-2026-12-31,specialty,Nurse educator,3287,3086.5,3582.5,8,4
-2026-12-31,specialty,Nurse manager,2824,2478.25,3238,64,17
-2026-12-31,specialty,Cath lab nurse,2551,2366,2824,1699,34
-2026-12-31,specialty,Nurse supervisor,2532,2235.75,2741.5,112,24
-2026-12-31,specialty,Infusion nurse,2432.5,2201.75,2622.5,201,25
-2026-12-31,specialty,Operating room nurse,2395,2147.25,2662.75,3522,37
-2026-12-31,specialty,Wound care nurse,2381.5,2147.75,2614,119,27
-2026-12-31,specialty,Labor and delivery nurse,2376,2051,2744,2067,35
-2026-12-31,specialty,RN case manager,2361,2099,2641,739,32
-2026-12-31,specialty,Endoscopy nurse,2292.5,2045.75,2556.75,364,31
-2026-12-31,specialty,NICU nurse,2271,2035.25,2534.5,608,31
-2026-12-31,specialty,Pediatric nurse,2270.5,2031.5,2482.25,420,31
-2026-12-31,specialty,Home health nurse,2257,2059,2507,596,29
-2026-12-31,specialty,ICU nurse,2198,1969,2475,5841,36
-2026-12-31,specialty,Oncology nurse,2171,1959,2419,710,32
-2026-12-31,specialty,Clinic nurse,2171,1945.75,2387,266,30
-2026-12-31,specialty,PACU nurse,2169,1919,2419,903,34
-2026-12-31,specialty,Emergency room nurse,2155.5,1946,2364,5805,38
-2026-12-31,specialty,Hospice nurse,2127,1989,2412,107,20
-2026-12-31,specialty,Telemetry nurse,2116,1909,2300,6318,36
-2026-12-31,specialty,Registered nurse,2088,1893,2325,3351,37
-2026-12-31,specialty,Charge nurse,2073,1961,2580,29,9
-2026-12-31,specialty,Dialysis nurse,2054,1896,2151,163,30
-2026-12-31,specialty,Med-surg nurse,2049,1847,2260,4916,34
-2026-12-31,specialty,Psychiatric nurse,2011,1823,2166.75,588,33
-2026-12-31,specialty,Mother-baby nurse,1948,1615,2312,290,28
-2026-12-31,specialty,Licensed practical nurse,1461.5,1294,1609,927,32
-2026-12-31,specialty,Dialysis technician,1131,1064.25,1579.5,10,6
-2026-12-31,specialty,Medication aide,1077,965,1148,11,6
-2026-12-31,specialty,Certified nursing assistant,1013,895.75,1172,397,17
-2026-12-31,specialty,Patient care technician,991.5,898.75,1043.25,21,6
+2027-01-01,specialty,Nurse practitioner,3550,3194,3861.25,60,4
+2027-01-01,specialty,Nurse educator,3112,2709,3323.5,8,5
+2027-01-01,specialty,Nurse manager,2824,2494.25,3238,66,20
+2027-01-01,specialty,Cath lab nurse,2563,2364,2838,1747,36
+2027-01-01,specialty,Nurse supervisor,2537,2217,2745,109,26
+2027-01-01,specialty,Infusion nurse,2421,2213,2624,208,30
+2027-01-01,specialty,Operating room nurse,2395.5,2147.25,2663,3652,38
+2027-01-01,specialty,Labor and delivery nurse,2376,2051,2752,2141,36
+2027-01-01,specialty,RN case manager,2367.5,2106.5,2665.5,770,34
+2027-01-01,specialty,Wound care nurse,2356,2173,2596.5,125,29
+2027-01-01,specialty,Endoscopy nurse,2295,2051.25,2550.5,380,33
+2027-01-01,specialty,Pediatric nurse,2270,2032.5,2484,427,31
+2027-01-01,specialty,Home health nurse,2264,2059,2507,610,31
+2027-01-01,specialty,NICU nurse,2254,2025,2533,653,33
+2027-01-01,specialty,ICU nurse,2199.5,1970.25,2484,6054,38
+2027-01-01,specialty,Oncology nurse,2172,1963.5,2419.5,743,34
+2027-01-01,specialty,Clinic nurse,2171,1959.5,2423.75,291,33
+2027-01-01,specialty,Emergency room nurse,2159,1948.5,2368,6110,39
+2027-01-01,specialty,PACU nurse,2149,1912.5,2410.5,939,37
+2027-01-01,specialty,Hospice nurse,2141,1989,2418,107,21
+2027-01-01,specialty,Charge nurse,2120,1934,2623.5,39,12
+2027-01-01,specialty,Telemetry nurse,2117,1912,2306,6541,37
+2027-01-01,specialty,Registered nurse,2089,1896,2326,3574,38
+2027-01-01,specialty,Dialysis nurse,2070.5,1896.25,2209.75,166,33
+2027-01-01,specialty,Med-surg nurse,2048,1845,2260,5047,36
+2027-01-01,specialty,Psychiatric nurse,2003,1820,2166.5,602,35
+2027-01-01,specialty,Mother-baby nurse,1953,1609.25,2340.75,294,33
+2027-01-01,specialty,Licensed practical nurse,1463,1293,1609,965,34
+2027-01-01,specialty,Dialysis technician,1122,1027.5,1567,11,7
+2027-01-01,specialty,Medication aide,1077,965,1283,12,7
+2027-01-01,specialty,Certified nursing assistant,1013,889,1166,413,19
+2027-01-01,specialty,Patient care technician,1006,981.5,1052.5,18,6
